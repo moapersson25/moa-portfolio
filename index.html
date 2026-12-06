@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Moa Persson, Industrial Design Engineering</title>
+  <meta name="description" content="Portfolio of Moa Persson, master's student in Industrial Design Engineering at Chalmers. Product design, CAD and prototyping.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@500;700;900&family=Geist:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<div class="page">
+
+  <header class="top">
+    <a class="brand" href="#top" id="top">Moa Persson <span>Gothenburg</span></a>
+    <nav aria-label="Main">
+      <a href="#portfolio">Portfolio</a>
+      <a href="#connect">Connect</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-text">
+        <h1>Moa Persson</h1>
+        <p class="role">Industrial Design Engineering master's student | Chalmers University of Technology</p>
+        <p class="bio">Bridging technical product thinking with hands-on, human-centered design. I turn user insights and functional requirements into tangible products through 3D CAD modeling, physical prototyping and visual storytelling.</p>
+      </div>
+      <!-- Replace images/moa.jpg with your photo (about 900 x 1000 px) -->
+      <img class="portrait" src="images/moa.jpg" alt="Portrait of Moa Persson" width="452" height="480">
+    </section>
+
+    <div class="contact">
+      <dl>
+        <div><dt>Email</dt><dd><a href="mailto:moaidapersson@gmail.com">moaidapersson@gmail.com</a></dd></div>
+        <div><dt>Location</dt><dd>Gothenburg, Sweden</dd></div>
+        <div><dt>LinkedIn</dt><dd><a href="https://linkedin.com/in/moa-persson-384379203">linkedin.com/in/moa-persson-384379203</a></dd></div>
+      </dl>
+      <!-- Put your CV in this folder with exactly this file name -->
+      <a class="btn" href="Moa_Persson_CV.pdf" download>
+        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m0 0l-5-5m5 5l5-5M4 21h16"/></svg>
+        Download CV
+      </a>
+    </div>
+
+    <section class="portfolio" id="portfolio" aria-labelledby="portfolio-title">
+      <h2 id="portfolio-title" class="big">Portfolio</h2>
+      <p class="intro">A selection of some projects I am proud of.</p>
+
+      <ul class="projects">
+        <!-- Rows with "soon" have no page yet. Remove the class and set a real href when the page exists. -->
+        <li>
+          <a class="row" href="flexcase.html">
+            <span class="title">FlexCase</span><span class="cat">Modular eyewear storage</span>
+            <span class="year">2026</span><span class="arrow" aria-hidden="true">&#8599;</span>
+            <img class="preview" src="images/flexcase.jpg" alt="" loading="lazy">
+          </a>
+        </li>
+        <li>
+          <a class="row" href="skoda-pulse.html">
+            <span class="title">&Scaron;koda Pulse</span><span class="cat">Visionary urban mobility concept</span>
+            <span class="year">2026</span><span class="arrow" aria-hidden="true">&#8599;</span>
+            <img class="preview" src="images/skoda-pulse.jpg" alt="" loading="lazy">
+          </a>
+        </li>
+        <li>
+          <a class="row soon" href="#portfolio" aria-disabled="true">
+            <span class="title">Design for Sustainable Behaviour</span><span class="cat">Coming soon</span>
+            <span class="year">2026</span><span class="arrow" aria-hidden="true">&#8599;</span>
+            <img class="preview" src="images/sustainable-behaviour.jpg" alt="" loading="lazy">
+          </a>
+        </li>
+        <li>
+          <a class="row soon" href="#portfolio" aria-disabled="true">
+            <span class="title">From Numerical to Physical Product Development</span><span class="cat">Coming soon</span>
+            <span class="year">2026</span><span class="arrow" aria-hidden="true">&#8599;</span>
+            <img class="preview" src="images/numerical-to-physical.jpg" alt="" loading="lazy">
+          </a>
+        </li>
+        <li>
+          <a class="row soon" href="#portfolio" aria-disabled="true">
+            <span class="title">Frame Displayer</span><span class="cat">Personal project</span>
+            <span class="year">2026</span><span class="arrow" aria-hidden="true">&#8599;</span>
+            <img class="preview" src="images/frame-displayer.jpg" alt="" loading="lazy">
+          </a>
+        </li>
+      </ul>
+    </section>
+
+    <section class="credentials" aria-label="Experience, education and skills">
+      <div>
+        <h2>Experience</h2>
+        <h3>Marketing Manager: Chalmers Women's Association</h3>
+        <p>Driving visual identity and graphic design across digital platforms.</p>
+        <h3>Technical &amp; Client Experience: Eyewear sales (Blickpunkten &amp; Synsam)</h3>
+        <p>Technical specifications and aesthetic guidance in a sales setting.</p>
+        <h3>Personal Projects: 3D printing and prototyping</h3>
+        <p>Designing, printing and iterating on my own products at home.</p>
+      </div>
+      <div>
+        <h2>Education</h2>
+        <h3>M.Sc. in Industrial Design Engineering</h3>
+        <p>Chalmers University of Technology (2026 &ndash; Present)</p>
+        <h3>B.Sc. in Mechanical Engineering: Design and Product Development</h3>
+        <p>Chalmers University of Technology (2023 &ndash; 2026)</p>
+        <p>Bachelor's thesis project: Developing an innovative eyeglass case from concept ideation to functional 3D modeling in CATIA V5.</p>
+      </div>
+      <div>
+        <h2>Core Skills</h2>
+        <h3>Design &amp; Engineering</h3>
+        <ul class="tags">
+          <li>3D CAD (CATIA V5, Autodesk Alias)</li><li>Prototyping</li><li>Design for Manufacturing (DfM)</li>
+          <li>Ergonomics</li><li>3D Printing (FDM)</li><li>Granta EduPack</li>
+        </ul>
+        <h3>Visual &amp; Digital</h3>
+        <ul class="tags">
+          <li>Affinity</li><li>Conceptual Design</li><li>Visual Storytelling</li><li>Branding</li><li>Figma</li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="connect" id="connect" aria-labelledby="connect-title">
+      <div>
+        <h2 id="connect-title" class="huge">Let's<br>Connect</h2>
+        <!-- Edit the month and year below -->
+        <p class="avail">Looking for an internship or summer role from [month year].</p>
+      </div>
+      <dl class="links">
+        <div><dt>Inquiries</dt><dd><a href="mailto:moaidapersson@gmail.com">moaidapersson@gmail.com</a></dd></div>
+        <div><dt>Network</dt><dd><a class="ul" href="https://linkedin.com/in/moa-persson-384379203">linkedin.com/in/moa-persson-384379203</a></dd></div>
+        <div><dt>Location</dt><dd>Gothenburg, Sweden</dd></div>
+      </dl>
+    </section>
+  </main>
+
+  <footer><p>&copy; 2026 Moa Persson. All rights reserved.</p></footer>
+</div>
+</body>
+</html>
